@@ -1,5 +1,5 @@
 ---
-title: Privacy Policy — Blocks: Puzzle Game
+title: "Privacy Policy - Blocks Puzzle Game"
 permalink: /privacy/
 ---
 
