@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Privacy Policy — Blocks: Puzzle Game
 
-**Effective date:** October 29, 2026
+**Effective date:** December 20, 2026
 
 ## 1. Introduction
 
@@ -23,15 +23,14 @@ The App includes the **Google Mobile Ads SDK** (Google AdMob) to show advertisin
 To remember your progress and preferences, the App stores the following on your device only:
 
 - your **best score**;
-- your **sound and vibration settings** (master volume, sound-effects volume, whether the spoken praise and vibration are on) and your chosen **color theme**, along with the themes you have unlocked;
+- your **sound and vibration settings** (master volume, sound-effects volume, and whether the spoken praise and vibration are on);
 - your **unfinished game**, if you leave one in progress (described below);
 - whether you have already played the **first-game tutorial**, so it is shown only once;
-- the **number of games you have finished**, used only to space out ads between games (for example, so a new player's first games have no ads between them);
-- your **daily missions progress and streak** (how far you are with today's missions, the days in a row you completed them, the bonus stars you have banked) and **gameplay totals** (games finished, lines cleared, your best combo and how often you cleared the whole board), used to show your missions and achievements.
+- the **number of games you have finished**, used only to space out ads between games (for example, so a new player's first games have no ads between them).
 
-This information is not sent to us, and we cannot see it. It is used only inside the App: to show your best score, missions and achievements, to apply your settings, to let you continue an unfinished game, and to decide how often ads may appear between games.
+This information is not sent to us, and we cannot see it. It is used only inside the App: to show your best score, to apply your settings, to let you continue an unfinished game, and to decide how often ads may appear between games.
 
-If you leave a game unfinished, the App saves the game state needed to continue it on your device: the board (including any star cells on it), the blocks waiting to be placed, your current score, combo and streak of clears, and how many of that game's rescues have been used. This lets you continue where you left off when you open the App again. This saved game stays on your device only, is not sent to us, and is removed when the game ends or you start a new one.
+If you leave a game unfinished, the App saves the game state needed to continue it on your device: the board, the blocks waiting to be placed, your current score, combo and streak of clears, and how many of that game's rescues have been used. This lets you continue where you left off when you open the App again. This saved game stays on your device only, is not sent to us, and is removed when the game ends or you start a new one.
 
 Android may include app data, such as these settings, in your device's own backup if you have device backup turned on. Your device's backup settings control this, not the App.
 
